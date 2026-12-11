@@ -1,0 +1,1 @@
+ERR_THERMAL_SKEW (E-120): Heating leftovers for 120 seconds produced a 212-degree ceramic bowl around a 36-degree lasagna core.
